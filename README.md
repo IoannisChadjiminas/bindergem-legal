@@ -2,9 +2,9 @@
 
 Static HTML and CSS for the BinderGem privacy policy, terms of service, and support page.
 
-- Privacy: https://ioannischadjiminas.github.io/pokesingle-legal/privacy/
-- Terms: https://ioannischadjiminas.github.io/pokesingle-legal/terms/
-- Support: https://ioannischadjiminas.github.io/pokesingle-legal/support/
+- Privacy: https://bindergem.com/privacy/
+- Terms: https://bindergem.com/terms/
+- Support: https://bindergem.com/support/
 
 Hosted with GitHub Pages from `main`, repository root. No build, JavaScript, or third-party assets are needed. Keep `.nojekyll`. Pages must remain publicly accessible without signing in.
 
